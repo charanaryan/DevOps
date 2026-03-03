@@ -1,0 +1,5 @@
+What is Linux
+
+	- It is an free open source, Unix based OS developed in 1971 by Linus Trovalds for the server, computer server and devices
+	- It is not an OS in itself , but it is a kernel which is an important part of an OS by which many fully functional OS can be made for e.g Linux 	  Ubuntu, Linux CentOS 
+	

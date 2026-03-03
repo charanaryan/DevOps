@@ -1,0 +1,95 @@
+Main command
+	-vim <file_name>
+
+To insert
+	-i
+
+To exit a interactive mode
+	-
+
+quit without saving
+	-Shift + :q!
+
+going bottom of a large file
+	-Shift + G
+
+going top
+	-gg
+
+Search
+
+	-reverse
+	 ?(your word)
+	 n for next
+
+	-forward
+	  /(your word)
+	  n for next
+
+
+To replace a word
+	-Shift + :%s/(old word)/(new word)
+	-Shift + :%s/(old word)/(new word)/g -globally changes
+
+To undo and Redo a file
+	- (u and Ctrl+R)
+
+To insert n next line and previous line without i(insert)
+	-(o and Shift + o)
+
+To go at the start and the end of a line
+	- (shift + i) and (shift + a)
+
+To remove a character 
+	-x
+
+To replace a character
+	-r
+
+To delete/ a line
+	-dd
+
+To delete n no. of lines
+	-ndd
+
+To revert the changes
+	-:e!
+
+cut and paste
+	- dd and p(paste below the line)
+	- dd and (shift + p)(paste above the line)
+ 
+
+copy and paste
+	COPY
+	-Shift v(select the whole line)
+	-v(manual line)
+	-y(to copy the selected part)
+
+	PASTE
+	- p or Shift + p
+
+
+
+Set line number
+	-Shift + :set nu
+
+Unset line no.
+	-Shift + :set nonu
+
+Syntax on/off
+	-Shift + :syntax on/off
+
+Directly jump to a line(x)
+	-:x
+
+Working with multiple file
+	-vim -o file1 file2
+
+To switch between files in multiple mode
+	-(ctrl + ww)
+
+To compare between two files
+	-vim -d file1 file2
+
+
